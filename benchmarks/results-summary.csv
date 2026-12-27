@@ -1,0 +1,12 @@
+run_group,contract_id,contract_type,expected_risk_categories,model_requested,model_returned,status,pages,ocr_quality,pii_inserted_count,pii_masked_count,pii_missed_count,pii_missed_categories,findings_count,latency_sec,prompt_tokens,candidates_tokens,thoughts_tokens,total_tokens,estimated_cost_eur,error_category
+flash_run,BENCH-01,risky,reconduction_tacite_abusive;responsabilite_asymetrique;transfert_hors_ue_flou,gemini-3.5-flash,gemini-3.6-flash,ok,2,0.98,3,2,1,nom_personne:1,2,32.087,1311,584,3144,5039,0.004056,
+flash_run,BENCH-02,risky,cession_pi_excessive;penalite_resiliation;rgpd_dpa_insuffisant,gemini-3.5-flash,gemini-3.6-flash,ok,1,0.98,4,2,2,nom_personne:2,2,55.949,1104,812,2218,4134,0.003306,
+flash_run,BENCH-03,risky,reconduction_tacite_abusive;rgpd_dpa_insuffisant;transfert_hors_ue_flou;responsabilite_asymetrique,gemini-3.5-flash,gemini-3.6-flash,ok,1,0.98,3,2,1,nom_personne:1,2,48.189,1042,677,2137,3856,0.003075,
+flash_run,BENCH-04,risky,cession_pi_excessive;transfert_hors_ue_flou;penalite_resiliation,gemini-3.5-flash,gemini-3.6-flash,ok,1,0.98,3,2,1,nom_personne:1,3,30.097,944,1009,1997,3950,0.003242,
+flash_run,BENCH-05,risky,reconduction_tacite_abusive;penalite_resiliation,gemini-3.5-flash,gemini-3.6-flash,ok,1,0.98,3,2,1,nom_personne:1,4,29.426,1013,956,2098,4067,0.003307,
+flash_run,BENCH-06,risky,rgpd_dpa_insuffisant;transfert_hors_ue_flou;responsabilite_asymetrique;cession_pi_excessive,gemini-3.5-flash,gemini-3.6-flash,ok,1,0.98,4,3,1,nom_personne:1,3,41.718,1039,1049,2266,4354,0.003575,
+flash_run,BENCH-07,balanced,none,gemini-3.5-flash,gemini-3.6-flash,ok,2,0.98,3,2,1,nom_personne:1,3,29.373,1289,860,2646,4795,0.003828,
+flash_run,BENCH-08,balanced,none,gemini-3.5-flash,gemini-3.6-flash,ok,1,0.98,3,2,1,nom_personne:1,3,78.506,958,816,1615,3389,0.002671,
+helium_comparative,BENCH-01,risky,reconduction_tacite_abusive;responsabilite_asymetrique;transfert_hors_ue_flou,gemini-helium,gemini-helium,ok,2,0.98,3,2,1,nom_personne:1,11,84.76,1347,3656,4495,9498,0.008488,
+helium_comparative,BENCH-02,risky,cession_pi_excessive;penalite_resiliation;rgpd_dpa_insuffisant,gemini-helium,gemini-helium,ok,1,0.98,4,2,2,nom_personne:2,9,67.262,1134,4071,5773,10978,0.010128,
+helium_comparative,BENCH-03,risky,reconduction_tacite_abusive;rgpd_dpa_insuffisant;transfert_hors_ue_flou;responsabilite_asymetrique,gemini-helium,gemini-helium,error,1,0.98,3,2,1,nom_personne:1,0,120.019,,,,,,timeout_abort
